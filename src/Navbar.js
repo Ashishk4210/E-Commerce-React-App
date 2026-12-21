@@ -11,12 +11,21 @@ const Navbar = () => {
             setSearchBar(false);
         }
     }  
+    const [categories, setCategories] = useState(false);
+    const handleCategories = () => {
+        if(categories === false){
+            setCategories(true);
+        }
+        else if(categories === true){
+            setCategories(false);
+        }
+    }  
     return (
         <div className="navigation">
             <div className="nav-bar">
-                <Link to='/'><h1>LOGO</h1></Link>
+                <Link to='/'><h1>The Goods Co.</h1></Link>
                 <div className="nav-middle">
-                    <p>Categories</p>
+                    <p onClick={handleCategories}>Categories</p>
                     <p>Today'sDeals</p>
                     <p>Coupons</p>
                 </div>
@@ -30,6 +39,15 @@ const Navbar = () => {
             <div className="search-bar" style={{ display: searchBar ? "block": "none"}}>
                 <input type="text" placeholder="Search for Products"/>
                 <button disabled>Search</button>
+            </div>
+            <div className="categories" style={{ display: categories ? "block": "none"}}>
+                <ul>
+                    <Link to='products/category/all'><li>All Products</li></Link>
+                    <Link to='products/category/electronics'><li>Electronics</li></Link>
+                    <Link to='products/category/jewelery'><li>Jewelery</li></Link>
+                    <Link to="products/category/men's clothing"><li>Men's Clothing</li></Link>
+                    <Link to="products/category/women's clothing"><li>Women's Clothing</li></Link>
+                </ul>
             </div>
         </div>
     );

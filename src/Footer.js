@@ -4,7 +4,7 @@ const Footer = () => {
             <h1>Curated for you. <br /> Made to <span>inspire.</span></h1>
             <div className="footer-container">
                 <ul>
-                    <li><h2>LOGO</h2></li>
+                    <li><h2>The Goods Co.</h2></li>
                     <li>Quality, convenience, and a better shopping experience.</li>
                 </ul>
                 <ul>

@@ -7,6 +7,8 @@ import Account from "./Account";
 import NotFound from "./NotFound";
 import Footer from "./Footer";
 import ProductDetails from "./ProductDetails";
+import Products from "./Products";
+
 
 function App() {
   return (
@@ -15,6 +17,7 @@ function App() {
       <div className="content">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/products/category/:category" element={<Products />} />
           <Route path="/products/:id" element={<ProductDetails />} />
           <Route path="/wishlist" element={<Wishlist />} />
           <Route path="/cart" element={<Cart />} />

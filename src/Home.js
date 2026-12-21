@@ -1,6 +1,5 @@
 import { Link } from "react-router";
 import useFetch from "./useFetch";
-import { useState } from "react";
 
 const Home = () => {
     const {data: products} = useFetch('https://fakestoreapi.com/products');
@@ -11,7 +10,7 @@ const Home = () => {
     return (
         <div className="home">
             <div className="banner">
-                <h1>Find Your Next Favourite.</h1>
+                <h1>Find Your <br /> Next <span>Favourite.</span></h1>
                 <p>Explore. Discover. Shop.</p>
                 <p>Discover handpicked products across categories, bringing your everyday favourites closer than ever.</p>
                 <Link><p>SHOP THE COLLECTION<ion-icon name="arrow-forward-outline"></ion-icon></p></Link>

@@ -19,13 +19,11 @@ body{
   color: #73302A;
 }
 .nav-bar h1{
-  color: #231A16;
-}
-.nav-middle{
-  margin-left: 40px;
+  color: #1a1423;
 }
 .nav-middle p{
   padding: 0 20px;
+  cursor: pointer;
 }
 .nav-right p{
   padding: 0 15px;
@@ -63,26 +61,50 @@ body{
   font-size: 1em;
   cursor: pointer;
 }
+.categories{
+  position: absolute;
+  z-index: 1;
+  background-color: #F7F4EF;
+  padding: 20px 0;
+  margin-left: 560px;
+  padding-left: 0;
+  border: 1px solid #432818;
+  border-radius: 20px;
+}
+.categories ul, li{
+  list-style: none;
+  padding: 0 10px;
+  color: #1a1423;
+}
+.categories a{
+  text-decoration: none;
+}
 .home{
   display: grid;
   gap: 20px;
 }
 .banner{
   
-  padding-top: 390px;
+  padding-top: 280px;
   padding-bottom: 40px;
-  background: url(https://www.imagetolayers.com/image-to-layers/product-bundle-photo-to-layers/electronics/original.webp) center center /cover no-repeat;
+  background: url(https://atcowarehouse.com/assets/hero-tech-BeiTCFwc.jpg) center center /cover no-repeat;
   align-items: end;
   padding-left: 20px;
 }
 .banner h1{
-  color: #163322;
+  color: #3d314a;
+  /* text-shadow: 0 0 1px #F7F4EF; */
+  padding: 0;
   font-size: 4.5em;
 }
 .banner p{
-  color: #163322;
+  color: #3d314a;
+  /* text-shadow: 0 0 1px #163322; */
   padding: 2px;
   font-size: 1.2em;
+}
+.banner span{
+  color: #fdf0d5;
 }
 .banner a{
   text-decoration-color: #163322;
@@ -170,4 +192,51 @@ body{
 .copyright p{
   color: #fdf0d5;
   margin-top: 20px;
+}
+.details{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.details img{
+  width: 400px;
+  height: 450px;
+  padding: 30px;
+  margin: 60px;
+  background-color: #96705b;
+  border-radius: 20px;
+}
+.details h1{
+  color: #1a1423;
+  margin: 20px 0;
+  margin-top: 0;
+  font-size: 2.5em;
+  padding: 0 20px;
+}
+.details p{
+  color: #3d314a;
+  padding: 2px 20px;
+  max-width: 80%;
+  font-size: 1em;
+}
+p.category{
+  margin-top: 60px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.products{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  align-items: center;
+  justify-items: center;
+  padding: 40px;
+}
+.products h1{
+  grid-column: 1/-1;
+  text-align: start;
+  align-self: start;
+  color: #1a1423;
+}
+.products h3, p{
+  color: #3d314a;
 }
