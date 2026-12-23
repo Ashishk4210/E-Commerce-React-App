@@ -25,7 +25,7 @@ const Navbar = () => {
             <div className="nav-bar">
                 <Link to='/'><h1>The Goods Co.</h1></Link>
                 <div className="nav-middle">
-                    <p onClick={handleCategories}>Categories</p>
+                    <p onMouseOver={handleCategories}>Categories</p>
                     <p>Today'sDeals</p>
                     <p>Coupons</p>
                 </div>
