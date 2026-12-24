@@ -1,3 +1,5 @@
+/* Global css */
+
 @import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
 *{
   margin: 0;
@@ -6,6 +8,9 @@
 body{
   background-color: #F7F4EF;
 }
+
+/* Navbar css */
+
 .nav-bar, .nav-middle, .nav-right{
   display: flex;
   justify-content: space-around;
@@ -79,67 +84,9 @@ body{
 .categories a{
   text-decoration: none;
 }
-.home{
-  display: grid;
-  gap: 20px;
-}
-.banner{
-  
-  padding-top: 280px;
-  padding-bottom: 40px;
-  background: url(https://atcowarehouse.com/assets/hero-tech-BeiTCFwc.jpg) center center /cover no-repeat;
-  align-items: end;
-  padding-left: 20px;
-}
-.banner h1{
-  color: #3d314a;
-  /* text-shadow: 0 0 1px #F7F4EF; */
-  padding: 0;
-  font-size: 4.5em;
-}
-.banner p{
-  color: #3d314a;
-  /* text-shadow: 0 0 1px #163322; */
-  padding: 2px;
-  font-size: 1.2em;
-}
-.banner span{
-  color: #fdf0d5;
-}
-.banner a{
-  text-decoration-color: #163322;
-}
-.featured{
-  display: grid;
-  padding: 20px;
-  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
-  /* justify-items: center; */
-  column-gap: 40px;
-}
-.featured h1{
-  grid-column: 1/-1;
-  text-align: start;
-  margin-bottom: 20px;
-  color: #432818;
-}
-.featured-preview img{
-  width: 200px;
-  height: 200px;
-  object-fit: contain;
-  display: block;
-  transition: transform 0.2s;
-  background-color: #b08968;
-  padding: 40px 20px;
-  border-radius: 30px;
-  box-shadow: 0 0 5px #b08968;
-}
-.featured-preview img:hover{
-  transform: scale(1.1);
-}
-.featured-preview h3, p{
-  width: 100%;
-  color: #73302A;
-}
+
+/* Footer css */
+
 .footer{
   background-color: #37423d;
   padding: 40px;
@@ -193,9 +140,84 @@ body{
   color: #fdf0d5;
   margin-top: 20px;
 }
+
+/* Product Preview css */
+
+.product-preview img{
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.2s;
+  background-color: #b08968;
+  padding: 40px 20px;
+  border-radius: 30px;
+  box-shadow: 0 0 5px #b08968;
+}
+.product-preview img:hover{
+  transform: scale(1.1);
+}
+
+/* Home Page css */
+
+.home{
+  display: grid;
+  gap: 20px;
+}
+.banner{
+  
+  padding-top: 280px;
+  padding-bottom: 40px;
+  background: url(https://atcowarehouse.com/assets/hero-tech-BeiTCFwc.jpg) center center /cover no-repeat;
+  align-items: end;
+  padding-left: 20px;
+}
+.banner h1{
+  color: #3d314a;
+  padding: 0;
+  font-size: 4.5em;
+}
+.banner p{
+  color: #3d314a;
+  padding: 2px;
+  font-size: 1.2em;
+}
+.banner span{
+  color: #fdf0d5;
+}
+.banner a{
+  text-decoration-color: #163322;
+}
+.featured{
+  display: grid;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  column-gap: 40px;
+}
+.featured h1{
+  grid-column: 1/-1;
+  text-align: start;
+  margin-bottom: 20px;
+  color: #432818;
+}
+
+/* ProductDetails page css */
+
 .details{
   display: grid;
   grid-template-columns: 1fr 1fr;
+}
+.details button{
+  border: 0;
+  display: block;
+  padding: 10px 30px;
+  background-color: #96705b;
+  color: #fdf0d5;
+  margin: 10px 0;
+  border-radius: 20px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 15px;
 }
 .details img{
   width: 400px;
@@ -223,7 +245,10 @@ p.category{
   margin-bottom: 0;
   padding-bottom: 0;
 }
-.preview > .product-preview{
+
+/* Products Page css */
+
+.preview{
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 30px;
@@ -240,21 +265,10 @@ p.category{
 .preview h3, p{
   color: #3d314a;
 }
-.product-preview img{
-  width: 200px;
-  height: 200px;
-  object-fit: contain;
-  display: block;
-  transition: transform 0.2s;
-  background-color: #b08968;
-  padding: 40px 20px;
-  border-radius: 30px;
-  box-shadow: 0 0 5px #b08968;
-}
-.product-preview img:hover{
-  transform: scale(1.1);
-}
-.wishlist{
+
+/* Wishlist/Cart Page css */
+
+.product-list{
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 30px;
@@ -262,18 +276,6 @@ p.category{
   justify-items: center;
   padding: 40px;
 }
-.wishlist h1{
+.product-list h1{
   grid-column: 1/-1;
-}
-.details button{
-  border: 0;
-  display: block;
-  padding: 10px 30px;
-  background-color: #96705b;
-  color: #fdf0d5;
-  margin: 10px 0;
-  border-radius: 20px;
-  font-size: 1em;
-  cursor: pointer;
-  margin-left: 15px;
 }

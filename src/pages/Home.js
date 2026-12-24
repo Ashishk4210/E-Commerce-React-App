@@ -1,11 +1,10 @@
 import { Link } from "react-router";
-import useFetch from "./useFetch";
+import useFetch from "../components/useFetch";
+import ProductPreview from "../components/ProductPreview";
 
 const Home = () => {
     const {data: products} = useFetch('https://fakestoreapi.com/products');
     const featured = products?.slice(0,5) || [];
-
-    
 
     return (
         <div className="home">
@@ -17,13 +16,7 @@ const Home = () => {
             </div>
             <div className="featured">
                 <h1>Featured products</h1>
-                {featured.map(product => (
-                    <div className="featured-preview" key={product.id}>
-                        <Link to={'/products/'+ product.id}><img src={product.image} alt={product.title} /></Link>
-                        <h3>{ product.title }</h3>
-                        <p>${ product.price }</p>
-                    </div>
-                ))}
+                {featured.map(product => <ProductPreview product={product} /> )}
             </div>
         </div>
     );

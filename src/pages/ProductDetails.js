@@ -1,6 +1,5 @@
 import { useNavigate, useParams } from "react-router";
-import useFetch from "./useFetch";
-import Wishlist from "./Wishlist";
+import useFetch from "../components/useFetch";
 
 const ProductDetails = ({ wishlist, cart, setCart , setWishlist }) => {
     const nav = useNavigate();
@@ -25,8 +24,6 @@ const ProductDetails = ({ wishlist, cart, setCart , setWishlist }) => {
         }
     }
 
-
-    
     return (
         <div className="product-details">
             {isPending && <div>Loading...</div> }
@@ -40,18 +37,8 @@ const ProductDetails = ({ wishlist, cart, setCart , setWishlist }) => {
                         <p>${product.price}</p>
                         <p>Rating: {product.rating.rate}</p>
                         <p>Rated by {product.rating.count} users</p>
-                        <button onClick={() => handleWishlist({
-                            id: product.id,
-                            title: product.title,
-                            price: product.price,
-                            image: product.image
-                        })}>Add to WishList</button>
-                        <button onClick={() => handleCart({
-                            id: product.id,
-                            title: product.title,
-                            price: product.price,
-                            image: product.image
-                        })}>Add to Cart</button>
+                        <button onClick={() => handleWishlist({id: product.id, title: product.title, price: product.price, image: product.image})}>Add to WishList</button>
+                        <button onClick={() => handleCart({id: product.id, title: product.title, price: product.price, image: product.image})}>Add to Cart</button>
                     </div>
             </div> }
         </div>
