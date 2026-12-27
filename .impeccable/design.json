@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T11:27:08+05:30",
+  "title": "Design System: The Goods Co.",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Cool Page",
+        "canonical": "#f6f7f8",
+        "tonalRamp": ["#cfd1d3", "#d8dadd", "#e1e3e5", "#e8eaec", "#eef0f1", "#f3f4f5", "#f6f7f8", "#fafafa"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#e1e1e1", "#e8e8e8", "#eeeeee", "#f3f3f3", "#f7f7f7", "#fafafa", "#fcfcfc", "#ffffff"]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Cool Raised Surface",
+        "canonical": "#eef0f2",
+        "tonalRamp": ["#c2c5c8", "#ccd0d3", "#d5d8db", "#dde0e3", "#e4e6e8", "#eaeced", "#eef0f2", "#f7f8f9"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "#191a1c",
+        "tonalRamp": ["#090a0b", "#101113", "#17181a", "#25262a", "#414348", "#74777d", "#bfc2c7", "#f6f7f8"]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Restrained Oxblood",
+        "canonical": "#73302a",
+        "tonalRamp": ["#351411", "#4a1d18", "#58231f", "#663027", "#73302a", "#8f4e46", "#b47a72", "#d9aaa2"]
+      },
+      "footer": {
+        "role": "neutral",
+        "displayName": "Deep Footer",
+        "canonical": "#1b1c1f",
+        "tonalRamp": ["#0d0e10", "#111214", "#151619", "#1b1c1f", "#34363a", "#55575d", "#a3a5aa", "#f2f2f1"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Home Display",
+        "purpose": "Hero promises and dominant account or 404 language."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Collection and section headings."
+      },
+      "title": {
+        "displayName": "Product Title",
+        "purpose": "Listing, detail, and collection titles."
+      },
+      "body": {
+        "displayName": "Interface Body",
+        "purpose": "Base interface copy and detail descriptions."
+      },
+      "label": {
+        "displayName": "Section Label",
+        "purpose": "Uppercase labels and compact navigation taxonomy."
+      }
+    },
+    "shadows": [
+      {
+        "name": "popover-depth",
+        "value": "0 18px 40px rgb(0 0 0 / 11%)",
+        "purpose": "Category menu only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "menu-enter",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Category menu and search-panel entrance."
+      },
+      {
+        "name": "copy-enter",
+        "value": "650ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Home introduction copy entrance."
+      },
+      {
+        "name": "product-enter",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Live catalog product entrance."
+      },
+      {
+        "name": "state-transition",
+        "value": "160ms ease",
+        "purpose": "Compact navigation, text, and border state changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "900px",
+        "purpose": "Hide the primary nav and move header and home/detail layouts toward simpler grids."
+      },
+      {
+        "name": "mobile",
+        "value": "640px",
+        "purpose": "Create the two-row header and stack catalog, detail, footer, and utility layouts."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square graphite action with oxblood hover.",
+      "html": "<button class=\"ds-btn-primary\">Explore all products <span aria-hidden=\"true\">↗</span></button>",
+      "css": ".ds-btn-primary{min-height:48px;padding:0 19px;display:inline-flex;align-items:center;justify-content:center;gap:20px;border:1px solid transparent;border-radius:0;background:#191a1c;color:#f6f7f8;font:560 13px/1.55 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;transition:background-color 180ms ease,color 180ms ease,transform 180ms ease}.ds-btn-primary:hover{background:#73302a;color:#ffffff;transform:translateY(-2px)}.ds-btn-primary:focus-visible{outline:2px solid #315fe8;outline-offset:4px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Square secondary action with a strong-line border.",
+      "html": "<button class=\"ds-btn-outline\">Save for later</button>",
+      "css": ".ds-btn-outline{min-height:48px;padding:0 19px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #bfc2c7;border-radius:0;background:transparent;color:#191a1c;font:560 13px/1.55 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;transition:border-color 180ms ease,background-color 180ms ease,transform 180ms ease}.ds-btn-outline:hover{border-color:#191a1c;background:#ffffff;transform:translateY(-2px)}.ds-btn-outline:focus-visible{outline:2px solid #315fe8;outline-offset:4px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Underlined catalog search field.",
+      "html": "<form class=\"ds-search\" role=\"search\"><label class=\"ds-visually-hidden\" for=\"ds-site-search\">Search the catalog</label><input id=\"ds-site-search\" type=\"search\" placeholder=\"Search the catalog\"><button type=\"submit\">Search</button></form>",
+      "css": ".ds-search{display:flex;gap:12px}.ds-search input{min-width:0;flex:1;padding:12px 2px;border:0;border-bottom:1px solid #bfc2c7;border-radius:0;background:transparent;color:#191a1c;font:400 15px/1.55 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}.ds-search input::placeholder{color:#74777d}.ds-search input:focus-visible{outline:2px solid #315fe8;outline-offset:4px}.ds-search button{padding:10px 20px;border:1px solid #191a1c;border-radius:0;background:#191a1c;color:#f6f7f8;font:560 13px/1.55 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}.ds-search button:hover{background:transparent;color:#191a1c}"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "description": "Sticky compact navigation with utility actions.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">The Goods <span>Co.</span></a><nav aria-label=\"Main navigation\"><a href=\"#\">Shop</a><a href=\"#\">All products</a></nav><div class=\"ds-actions\"><a href=\"#\">Saved</a><a href=\"#\">Bag <span class=\"ds-badge\">0</span></a></div></header>",
+      "css": ".ds-nav{min-height:76px;padding:0 clamp(20px,5vw,76px);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:28px;border-bottom:1px solid #dfe1e4;background:rgba(246,247,248,.94);backdrop-filter:blur(16px)}.ds-brand{color:#191a1c;font-size:19px;font-weight:650;letter-spacing:-.055em;text-decoration:none}.ds-brand span{color:#73302a;font-weight:450}.ds-nav nav,.ds-actions{display:flex;align-items:center;gap:28px}.ds-nav nav a,.ds-actions a{color:#414348;font-size:13px;text-decoration:none}.ds-nav a:hover{color:#73302a}.ds-actions{justify-content:flex-end}.ds-badge{min-width:19px;height:19px;padding:0 5px;display:inline-grid;place-items:center;border:1px solid #bfc2c7;border-radius:50px;color:#191a1c;font-size:10px}"
+    },
+    {
+      "name": "Count Badge",
+      "kind": "chip",
+      "description": "Pill-shaped catalog count.",
+      "html": "<span class=\"ds-badge\">3</span>",
+      "css": ".ds-badge{min-width:19px;height:19px;padding:0 5px;display:inline-grid;place-items:center;border:1px solid #bfc2c7;border-radius:50px;color:#191a1c;background:transparent;font:400 10px/1 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "description": "Flat catalog card with contained product image and compact metadata.",
+      "html": "<article class=\"ds-card\"><a class=\"ds-card-image\" href=\"#\"><span class=\"ds-product-placeholder\">Product image</span></a><div class=\"ds-card-info\"><a href=\"#\">Everyday essential</a><div><strong>$24.00</strong><span aria-label=\"Rated 4.5 out of 5\"><b aria-hidden=\"true\">★</b> 4.5</span></div></div></article>",
+      "css": ".ds-card{min-width:0;display:flex;flex-direction:column}.ds-card-image{aspect-ratio:.87;padding:34px;display:grid;place-items:center;overflow:hidden;background:#eef0f2;text-decoration:none}.ds-product-placeholder{color:#74777d;font-size:12px}.ds-card-info{padding-top:13px;display:flex;flex-direction:column}.ds-card-info>a{color:#414348;font-size:13px;line-height:1.4;text-decoration:none}.ds-card-info>a:hover{color:#73302a}.ds-card-info>div{width:100%;margin-top:8px;display:flex;align-items:center;justify-content:space-between}.ds-card-info strong{color:#191a1c;font-size:13px;font-weight:600}.ds-card-info span{color:#74777d;font-size:11px}.ds-card-info b{color:#73302a}"
+    },
+    {
+      "name": "Category Menu",
+      "kind": "custom",
+      "description": "Two-column popover used to browse shop categories.",
+      "html": "<nav class=\"ds-category-menu\" aria-label=\"Shop by category\"><a href=\"#\">All products</a><a href=\"#\">Electronics</a><a href=\"#\">Jewelry</a><a href=\"#\">Clothing</a></nav>",
+      "css": ".ds-category-menu{width:min(440px,calc(100vw - 32px));padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:2px;border:1px solid #dfe1e4;background:#ffffff;box-shadow:0 18px 40px rgb(0 0 0 / 11%);animation:ds-menu-enter 180ms cubic-bezier(.16,1,.3,1) both}.ds-category-menu a{padding:12px 14px;color:#414348;font:400 13px/1.55 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;text-decoration:none}.ds-category-menu a:hover{background:#eef0f2;color:#191a1c}@keyframes ds-menu-enter{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Precise Goods Catalog",
+    "overview": "The system is quiet, editorial, and catalog-led. Cool white and graphite surfaces hold crisp product imagery, while fine borders and a restrained oxblood accent add definition without retail clutter. It uses strong, left-aligned headlines but keeps controls and metadata compact, so the catalog remains the visual authority.\n\nThe interface is built around Apple-like restraint and Linear-like precision: generous framing, tight type, low-radius geometry, and deliberate transitions. The catalog supports discovery, inspection, saving, and bag actions without presenting account or checkout capabilities that do not exist.",
+    "keyCharacteristics": [
+      "Cool neutral surfaces with graphite text",
+      "Restrained oxblood used for identity, status, and interaction emphasis",
+      "Editorial display type paired with compact operational labels",
+      "Crisp contained product imagery on flat raised surfaces",
+      "Fine-line structure instead of cards, shadows, or heavy decoration"
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Oxblood is reserved for one meaning at a time: identity, rating/status emphasis, or direct interaction emphasis. It is not used as a large surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fine Rule Doctrine",
+        "body": "Prefer fine line or strong line to separate content over containers, shadow, or filled panels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tight Display Rule",
+        "body": "Hero and section headings use negative letter spacing (-0.055em to -0.085em) and compact line heights. Metadata keeps normal or slightly open tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Real Data Rule",
+        "body": "Titles, prices, ratings, descriptions, and result counts come from the live catalog and remain visually secondary to the product image and primary action.",
+        "section": "typography"
+      },
+      {
+        "name": "The Catalog First Rule",
+        "body": "Section headings, metadata, and utility copy frame catalog content rather than displacing it.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Product cards and catalog panels do not cast shadows. Use the cool raised surface for an image stage and fine line for separation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the system sans-serif stack and keep display letter spacing negative.",
+      "Do keep content in the 1320px centered container and use the fluid page gutter.",
+      "Do use fine line rules before containers or shadows.",
+      "Do keep product imagery contained on the cool raised surface with no card shadow.",
+      "Do provide a 2px focus ring with 4px offset.",
+      "Do preserve reduced-motion behavior by reducing durations to 0.01ms."
+    ],
+    "donts": [
+      "Don't add radii to buttons, fields, or catalog cards; square geometry is normative.",
+      "Don't turn oxblood into a large surface or general background.",
+      "Don't add decorative shadows to product cards or page sections.",
+      "Don't fabricate account, checkout, support, or commercial features that are not implemented.",
+      "Don't replace live catalog data with hardcoded product content."
+    ]
+  }
+}
